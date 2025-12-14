@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>HTML links</title>
+
+<style>
+	a:link
+	{
+     color:green;
+     background-color: transparent;
+     text-decoration: none;
+	}
+
+	a:visited
+	{
+		color: purple;
+		background-color: yellow;
+		text-decoration: underline;
+	}
+
+	a:active
+	{
+      color: brown;
+      background-color: pink;
+
+	}
+	
+	a:hover
+	{
+		color: grey;
+		background-color: skyblue;
+	}
+</style>
+
+</head>
+<body>
+
+ <h3>Internal Link</h3>
+ <a href="html_images.html">HTML Images</a>
+
+ <h2>External Link</h2>
+ <a href="https://kelantan.uitm.edu.my/index.php/en/">Visit UITM Kelantan</a>
+
+ <h3>Target Attributes</h3>
+ <a href="html_color.html" target="_self">HTML colors</a>
+ <a href="html_color,html" target="_blank">HTML colors</a>
+
+ <h3>Image as Link</h3>
+ <a href="https://kelantan.uitm.edu.my/index.php/en/" target="_blank" title="UITM Kelantan Page"><img src="button/button_home.png"></a>
+
+ <h3>Button as Links</h3>
+ <button onclick="document.location='html.images.html'">HTML Image</button>
+
+</body>
+</html>

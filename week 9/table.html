@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>HTML Table</title>
+	<style>
+		table, tr, th, td 
+		{
+			border: 2px solid yellow;
+			border-collapse: collapse;
+		}
+		th, td 
+		{
+			padding: 45px;
+		}
+		th 
+		{
+			background-color: grey;
+			color: blue;
+		}
+		tr:nth-child(odd)
+		{
+			background-color: green;
+		}
+		tr:nth-child(even)
+		{
+			background-color: orange;
+		}
+		td 
+		{
+			text-align: center;
+		}
+		td:hover 
+		{
+			background-color: brown;
+		}
+	</style>
+</head>
+<body>
+ <h2>Basic Table</h2>
+ <table style="width: 100%">
+ 	<caption>Basic HTML Table</caption>
+ 	<tr>
+ 		<th style="width:30%">Name</th>
+ 		<th style="width:15%">Age</th>
+ 		<th style="width:45%">fav food</th>
+ 		<th style="width:10%">fav animal</th>
+ 	</tr>
+ 	<tr>
+ 		<td>Nur Fazlianna</td>
+ 		<td>20</td>
+ 		<td>Tiramisu</td>
+ 		<td><img src="images/owl.png" style="height: 100px;"></td>
+ 	</tr>
+ 	<tr style="height: 250px;">
+ 		<td>Nur Fazlianna</td>
+ 		<td>20</td>
+ 		<td>Tiramisu</td>
+ 		<td><img src="images/owl.png" style="height: 100px;"></td>
+ 	</tr>
+ 	<tr>
+ 		<td>Nur Fazlianna</td>
+ 		<td>20</td>
+ 		<td>Tiramisu</td>
+ 		<td><img src="images/owl.png" style="height: 100px;"></td>
+ 	</tr>
+ </table>
+
+ <h2>colspan</h2>
+<table style="width:100%">
+	<tr>
+		<th>Name</th>
+		<th>Student ID</th>
+		<th colspan="3">Subject</th>
+	</tr>
+	<tr>
+		<td>Nur Fazlianna</td>
+		<td>2023626828</td>
+		<td>IMD318</td>
+		<td>IMD317</td>
+		<td>IMD313</td>
+	</tr>
+</table>
+
+<h2>Rowspan</h2>
+<table style="width:70%">
+	<tr>
+		<th>Name</th>
+		<td>Fazlianna</td>
+	</tr>
+	<tr>
+		<th rowspan="2">Email</th>
+		<td>2023626828@student.uitm.edu.my</td>
+	</tr>
+	<tr>
+		<td>fazlianna@gmail.com</td>
+	</tr>
+	<tr>
+		<th>Address</th>
+		<td rowspan="2">Kelantan</td>
+	</tr>
+	<tr>
+		<th>Recent Address</th>
+	</tr>
+</table>
+</body>
+</html>
